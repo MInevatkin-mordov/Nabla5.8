@@ -1,0 +1,857 @@
+[
+  {
+    "designation": "α CMa",
+    "name": "Сириус",
+    "constellation": "Большого Пса",
+    "ra": 101.287,
+    "dec": -16.716,
+    "mag": -1.46,
+    "spectral": "A1V"
+  },
+  {
+    "designation": "α Car",
+    "name": "Канопус",
+    "constellation": "Киля",
+    "ra": 95.988,
+    "dec": -52.696,
+    "mag": -0.74,
+    "spectral": "A9II"
+  },
+  {
+    "designation": "α Cen",
+    "name": "Ригиль Кентаврус",
+    "constellation": "Центавра",
+    "ra": 219.902,
+    "dec": -60.834,
+    "mag": -0.27,
+    "spectral": "G2V"
+  },
+  {
+    "designation": "α Boo",
+    "name": "Арктур",
+    "constellation": "Волопаса",
+    "ra": 213.915,
+    "dec": 19.182,
+    "mag": -0.05,
+    "spectral": "K1.5III"
+  },
+  {
+    "designation": "α Lyr",
+    "name": "Вега",
+    "constellation": "Лиры",
+    "ra": 279.234,
+    "dec": 38.784,
+    "mag": 0.03,
+    "spectral": "A0V"
+  },
+  {
+    "designation": "α Aur",
+    "name": "Капелла",
+    "constellation": "Возничего",
+    "ra": 79.172,
+    "dec": 45.998,
+    "mag": 0.08,
+    "spectral": "G3III"
+  },
+  {
+    "designation": "β Ori",
+    "name": "Ригель",
+    "constellation": "Ориона",
+    "ra": 78.634,
+    "dec": -8.202,
+    "mag": 0.13,
+    "spectral": "B8Ia"
+  },
+  {
+    "designation": "α CMi",
+    "name": "Процион",
+    "constellation": "Малого Пса",
+    "ra": 114.825,
+    "dec": 5.225,
+    "mag": 0.34,
+    "spectral": "F5IV-V"
+  },
+  {
+    "designation": "α Eri",
+    "name": "Ахернар",
+    "constellation": "Эридана",
+    "ra": 24.429,
+    "dec": -57.237,
+    "mag": 0.46,
+    "spectral": "B6V"
+  },
+  {
+    "designation": "α Ori",
+    "name": "Бетельгейзе",
+    "constellation": "Ориона",
+    "ra": 88.793,
+    "dec": 7.407,
+    "mag": 0.5,
+    "spectral": "M1-M2Ia"
+  },
+  {
+    "designation": "β Cen",
+    "name": "Хадар",
+    "constellation": "Центавра",
+    "ra": 210.956,
+    "dec": -60.373,
+    "mag": 0.61,
+    "spectral": "B1III"
+  },
+  {
+    "designation": "α Aql",
+    "name": "Альтаир",
+    "constellation": "Орла",
+    "ra": 297.696,
+    "dec": 8.868,
+    "mag": 0.76,
+    "spectral": "A7V"
+  },
+  {
+    "designation": "α Cru",
+    "name": "Акрукс",
+    "constellation": "Южного Креста",
+    "ra": 186.65,
+    "dec": -63.099,
+    "mag": 0.77,
+    "spectral": "B0.5IV"
+  },
+  {
+    "designation": "α Tau",
+    "name": "Альдебаран",
+    "constellation": "Тельца",
+    "ra": 68.98,
+    "dec": 16.509,
+    "mag": 0.85,
+    "spectral": "K5III"
+  },
+  {
+    "designation": "α Sco",
+    "name": "Антарес",
+    "constellation": "Скорпиона",
+    "ra": 247.352,
+    "dec": -26.432,
+    "mag": 0.96,
+    "spectral": "M1.5Iab"
+  },
+  {
+    "designation": "α Vir",
+    "name": "Спика",
+    "constellation": "Девы",
+    "ra": 201.298,
+    "dec": -11.161,
+    "mag": 0.98,
+    "spectral": "B1III-IV"
+  },
+  {
+    "designation": "β Gem",
+    "name": "Поллукс",
+    "constellation": "Близнецов",
+    "ra": 116.329,
+    "dec": 28.026,
+    "mag": 1.14,
+    "spectral": "K0III"
+  },
+  {
+    "designation": "α PsA",
+    "name": "Фомальгаут",
+    "constellation": "Южной Рыбы",
+    "ra": 344.413,
+    "dec": -29.622,
+    "mag": 1.16,
+    "spectral": "A3V"
+  },
+  {
+    "designation": "α Cyg",
+    "name": "Денеб",
+    "constellation": "Лебедя",
+    "ra": 310.358,
+    "dec": 45.28,
+    "mag": 1.25,
+    "spectral": "A2Ia"
+  },
+  {
+    "designation": "β Cru",
+    "name": "Мимоза",
+    "constellation": "Южного Креста",
+    "ra": 191.93,
+    "dec": -59.689,
+    "mag": 1.25,
+    "spectral": "B0.5III"
+  },
+  {
+    "designation": "α Leo",
+    "name": "Регул",
+    "constellation": "Льва",
+    "ra": 152.093,
+    "dec": 11.967,
+    "mag": 1.36,
+    "spectral": "B8IV"
+  },
+  {
+    "designation": "ε CMa",
+    "name": "Адара",
+    "constellation": "Большого Пса",
+    "ra": 104.656,
+    "dec": -28.972,
+    "mag": 1.5,
+    "spectral": "B2II"
+  },
+  {
+    "designation": "α Gem",
+    "name": "Кастор",
+    "constellation": "Близнецов",
+    "ra": 113.649,
+    "dec": 31.888,
+    "mag": 1.58,
+    "spectral": "A1V"
+  },
+  {
+    "designation": "γ Cru",
+    "name": "Гакрукс",
+    "constellation": "Южного Креста",
+    "ra": 187.791,
+    "dec": -57.113,
+    "mag": 1.63,
+    "spectral": "M3.5III"
+  },
+  {
+    "designation": "λ Sco",
+    "name": "Шаула",
+    "constellation": "Скорпиона",
+    "ra": 263.402,
+    "dec": -37.104,
+    "mag": 1.63,
+    "spectral": "B1.5IV"
+  },
+  {
+    "designation": "γ Ori",
+    "name": "Беллатрикс",
+    "constellation": "Ориона",
+    "ra": 81.283,
+    "dec": 6.35,
+    "mag": 1.64,
+    "spectral": "B2III"
+  },
+  {
+    "designation": "β Tau",
+    "name": "Эльнат",
+    "constellation": "Тельца",
+    "ra": 81.573,
+    "dec": 28.608,
+    "mag": 1.65,
+    "spectral": "B7III"
+  },
+  {
+    "designation": "β Car",
+    "name": "Миаплацидус",
+    "constellation": "Киля",
+    "ra": 138.3,
+    "dec": -69.717,
+    "mag": 1.68,
+    "spectral": "A2IV"
+  },
+  {
+    "designation": "ε Ori",
+    "name": "Альнилам",
+    "constellation": "Ориона",
+    "ra": 84.053,
+    "dec": -1.202,
+    "mag": 1.69,
+    "spectral": "B0Ia"
+  },
+  {
+    "designation": "α Gru",
+    "name": "Альнаир",
+    "constellation": "Журавля",
+    "ra": 332.058,
+    "dec": -46.961,
+    "mag": 1.74,
+    "spectral": "B6V"
+  },
+  {
+    "designation": "ε UMa",
+    "name": "Алиот",
+    "constellation": "Большой Медведицы",
+    "ra": 193.507,
+    "dec": 55.96,
+    "mag": 1.76,
+    "spectral": "A1III"
+  },
+  {
+    "designation": "ζ Ori",
+    "name": "Альнитак",
+    "constellation": "Ориона",
+    "ra": 85.19,
+    "dec": -1.943,
+    "mag": 1.77,
+    "spectral": "O9.5Ib"
+  },
+  {
+    "designation": "α UMa",
+    "name": "Дубхе",
+    "constellation": "Большой Медведицы",
+    "ra": 165.932,
+    "dec": 61.751,
+    "mag": 1.79,
+    "spectral": "K0III"
+  },
+  {
+    "designation": "α Per",
+    "name": "Мирфак",
+    "constellation": "Персея",
+    "ra": 51.081,
+    "dec": 49.861,
+    "mag": 1.79,
+    "spectral": "F5Ib"
+  },
+  {
+    "designation": "δ CMa",
+    "name": "Везен",
+    "constellation": "Большого Пса",
+    "ra": 107.098,
+    "dec": -26.393,
+    "mag": 1.83,
+    "spectral": "F8Ia"
+  },
+  {
+    "designation": "ε Sgr",
+    "name": "Каус Аустралис",
+    "constellation": "Стрельца",
+    "ra": 276.043,
+    "dec": -34.385,
+    "mag": 1.85,
+    "spectral": "B9.5III"
+  },
+  {
+    "designation": "ε Car",
+    "name": "Авиор",
+    "constellation": "Киля",
+    "ra": 125.628,
+    "dec": -59.51,
+    "mag": 1.86,
+    "spectral": "K3III"
+  },
+  {
+    "designation": "η UMa",
+    "name": "Алькаид",
+    "constellation": "Большой Медведицы",
+    "ra": 206.885,
+    "dec": 49.313,
+    "mag": 1.86,
+    "spectral": "B3V"
+  },
+  {
+    "designation": "β Aur",
+    "name": "Менкалинан",
+    "constellation": "Возничего",
+    "ra": 89.882,
+    "dec": 44.947,
+    "mag": 1.9,
+    "spectral": "A1IV"
+  },
+  {
+    "designation": "α TrA",
+    "name": "Атрия",
+    "constellation": "Южного Треугольника",
+    "ra": 252.166,
+    "dec": -69.028,
+    "mag": 1.91,
+    "spectral": "K2Ib-IIa"
+  },
+  {
+    "designation": "γ Gem",
+    "name": "Альхена",
+    "constellation": "Близнецов",
+    "ra": 99.428,
+    "dec": 16.399,
+    "mag": 1.93,
+    "spectral": "A0IV"
+  },
+  {
+    "designation": "α Pav",
+    "name": "Пикок",
+    "constellation": "Павлина",
+    "ra": 306.412,
+    "dec": -56.735,
+    "mag": 1.94,
+    "spectral": "B2IV"
+  },
+  {
+    "designation": "α UMi",
+    "name": "Полярная звезда",
+    "constellation": "Малой Медведицы",
+    "ra": 37.955,
+    "dec": 89.264,
+    "mag": 1.98,
+    "spectral": "F7Ib"
+  },
+  {
+    "designation": "β CMa",
+    "name": "Мирцам",
+    "constellation": "Большого Пса",
+    "ra": 95.675,
+    "dec": -17.956,
+    "mag": 1.98,
+    "spectral": "B1II-III"
+  },
+  {
+    "designation": "α Hya",
+    "name": "Альфард",
+    "constellation": "Гидры",
+    "ra": 141.897,
+    "dec": -8.659,
+    "mag": 1.98,
+    "spectral": "K3II-III"
+  },
+  {
+    "designation": "α Ari",
+    "name": "Хамаль",
+    "constellation": "Овна",
+    "ra": 31.793,
+    "dec": 23.462,
+    "mag": 2.0,
+    "spectral": "K2III"
+  },
+  {
+    "designation": "β Cet",
+    "name": "Дифда",
+    "constellation": "Кита",
+    "ra": 10.897,
+    "dec": -17.987,
+    "mag": 2.04,
+    "spectral": "K0III"
+  },
+  {
+    "designation": "σ Sgr",
+    "name": "Нунки",
+    "constellation": "Стрельца",
+    "ra": 283.816,
+    "dec": -26.297,
+    "mag": 2.05,
+    "spectral": "B2.5V"
+  },
+  {
+    "designation": "θ Cen",
+    "name": "Менкент",
+    "constellation": "Центавра",
+    "ra": 210.965,
+    "dec": -36.37,
+    "mag": 2.06,
+    "spectral": "K0III"
+  },
+  {
+    "designation": "α And",
+    "name": "Альферац",
+    "constellation": "Андромеды",
+    "ra": 2.097,
+    "dec": 29.091,
+    "mag": 2.06,
+    "spectral": "B8IV"
+  },
+  {
+    "designation": "β And",
+    "name": "Мирах",
+    "constellation": "Андромеды",
+    "ra": 17.433,
+    "dec": 35.621,
+    "mag": 2.07,
+    "spectral": "M0III"
+  },
+  {
+    "designation": "β UMi",
+    "name": "Кохаб",
+    "constellation": "Малой Медведицы",
+    "ra": 222.676,
+    "dec": 74.156,
+    "mag": 2.07,
+    "spectral": "K4III"
+  },
+  {
+    "designation": "α Oph",
+    "name": "Расальхаг",
+    "constellation": "Змееносца",
+    "ra": 263.734,
+    "dec": 12.56,
+    "mag": 2.08,
+    "spectral": "A5III"
+  },
+  {
+    "designation": "κ Ori",
+    "name": "Саиф",
+    "constellation": "Ориона",
+    "ra": 86.939,
+    "dec": -9.67,
+    "mag": 2.09,
+    "spectral": "B0.5Ia"
+  },
+  {
+    "designation": "β Leo",
+    "name": "Денебола",
+    "constellation": "Льва",
+    "ra": 177.265,
+    "dec": 14.572,
+    "mag": 2.14,
+    "spectral": "A3V"
+  },
+  {
+    "designation": "β Per",
+    "name": "Алголь",
+    "constellation": "Персея",
+    "ra": 47.042,
+    "dec": 40.956,
+    "mag": 2.12,
+    "spectral": "B8V"
+  },
+  {
+    "designation": "γ Cen",
+    "name": "Мухлифаин",
+    "constellation": "Центавра",
+    "ra": 190.379,
+    "dec": -48.96,
+    "mag": 2.2,
+    "spectral": "A1IV"
+  },
+  {
+    "designation": "ζ Pup",
+    "name": "Наос",
+    "constellation": "Кормы",
+    "ra": 120.896,
+    "dec": -40.003,
+    "mag": 2.21,
+    "spectral": "O4If"
+  },
+  {
+    "designation": "ι Car",
+    "name": "Аспидиске",
+    "constellation": "Киля",
+    "ra": 139.273,
+    "dec": -59.275,
+    "mag": 2.25,
+    "spectral": "A9Ib"
+  },
+  {
+    "designation": "α CrB",
+    "name": "Альфекка",
+    "constellation": "Северной Короны",
+    "ra": 233.672,
+    "dec": 26.715,
+    "mag": 2.23,
+    "spectral": "A0V"
+  },
+  {
+    "designation": "γ Cyg",
+    "name": "Садр",
+    "constellation": "Лебедя",
+    "ra": 305.557,
+    "dec": 40.257,
+    "mag": 2.2,
+    "spectral": "F8Ib"
+  },
+  {
+    "designation": "β Cas",
+    "name": "Каф",
+    "constellation": "Кассиопеи",
+    "ra": 2.295,
+    "dec": 59.15,
+    "mag": 2.27,
+    "spectral": "F2III"
+  },
+  {
+    "designation": "γ Dra",
+    "name": "Этамин",
+    "constellation": "Дракона",
+    "ra": 269.152,
+    "dec": 51.489,
+    "mag": 2.23,
+    "spectral": "K5III"
+  },
+  {
+    "designation": "α Cas",
+    "name": "Шедар",
+    "constellation": "Кассиопеи",
+    "ra": 10.127,
+    "dec": 56.537,
+    "mag": 2.24,
+    "spectral": "K0III"
+  },
+  {
+    "designation": "η CMa",
+    "name": "Алудра",
+    "constellation": "Большого Пса",
+    "ra": 111.024,
+    "dec": -29.303,
+    "mag": 2.45,
+    "spectral": "B5Ia"
+  },
+  {
+    "designation": "ε Boo",
+    "name": "Изар",
+    "constellation": "Волопаса",
+    "ra": 221.247,
+    "dec": 27.074,
+    "mag": 2.35,
+    "spectral": "K0II-III"
+  },
+  {
+    "designation": "ε Peg",
+    "name": "Эниф",
+    "constellation": "Пегаса",
+    "ra": 326.046,
+    "dec": 9.875,
+    "mag": 2.38,
+    "spectral": "K2Ib"
+  },
+  {
+    "designation": "γ Crv",
+    "name": "Гиена",
+    "constellation": "Ворона",
+    "ra": 183.951,
+    "dec": -17.542,
+    "mag": 2.59,
+    "spectral": "B8III"
+  },
+  {
+    "designation": "δ Sgr",
+    "name": "Каус Медиа",
+    "constellation": "Стрельца",
+    "ra": 275.248,
+    "dec": -29.828,
+    "mag": 2.7,
+    "spectral": "K3III"
+  },
+  {
+    "designation": "η Oph",
+    "name": "Сабик",
+    "constellation": "Змееносца",
+    "ra": 258.038,
+    "dec": -15.725,
+    "mag": 2.43,
+    "spectral": "A2V"
+  },
+  {
+    "designation": "α Peg",
+    "name": "Маркаб",
+    "constellation": "Пегаса",
+    "ra": 346.19,
+    "dec": 15.205,
+    "mag": 2.49,
+    "spectral": "A0V"
+  },
+  {
+    "designation": "α Cet",
+    "name": "Менкар",
+    "constellation": "Кита",
+    "ra": 45.57,
+    "dec": 4.09,
+    "mag": 2.54,
+    "spectral": "M1.5III"
+  },
+  {
+    "designation": "β UMa",
+    "name": null,
+    "constellation": "Большой Медведицы",
+    "ra": 165.46,
+    "dec": 56.382,
+    "mag": 2.37,
+    "spectral": "A1V"
+  },
+  {
+    "designation": "γ UMa",
+    "name": null,
+    "constellation": "Большой Медведицы",
+    "ra": 178.458,
+    "dec": 53.695,
+    "mag": 2.44,
+    "spectral": "A0V"
+  },
+  {
+    "designation": "δ UMa",
+    "name": null,
+    "constellation": "Большой Медведицы",
+    "ra": 183.857,
+    "dec": 57.033,
+    "mag": 3.31,
+    "spectral": "A3V"
+  },
+  {
+    "designation": "ζ UMa",
+    "name": "Мицар",
+    "constellation": "Большой Медведицы",
+    "ra": 200.981,
+    "dec": 54.925,
+    "mag": 2.23,
+    "spectral": "A2V"
+  },
+  {
+    "designation": "δ Ori",
+    "name": "Минтака",
+    "constellation": "Ориона",
+    "ra": 83.002,
+    "dec": -0.299,
+    "mag": 2.23,
+    "spectral": "O9.5II"
+  },
+  {
+    "designation": "γ Cas",
+    "name": null,
+    "constellation": "Кассиопеи",
+    "ra": 14.177,
+    "dec": 60.717,
+    "mag": 2.47,
+    "spectral": "B0.5IVe"
+  },
+  {
+    "designation": "δ Cas",
+    "name": "Рухба",
+    "constellation": "Кассиопеи",
+    "ra": 37.742,
+    "dec": 60.235,
+    "mag": 2.68,
+    "spectral": "A5III"
+  },
+  {
+    "designation": "ε Cas",
+    "name": null,
+    "constellation": "Кассиопеи",
+    "ra": 45.13,
+    "dec": 63.67,
+    "mag": 3.35,
+    "spectral": "B3III"
+  },
+  {
+    "designation": "β Cyg",
+    "name": "Альбирео",
+    "constellation": "Лебедя",
+    "ra": 292.68,
+    "dec": 27.96,
+    "mag": 3.18,
+    "spectral": "K3II"
+  },
+  {
+    "designation": "δ Cyg",
+    "name": null,
+    "constellation": "Лебедя",
+    "ra": 296.244,
+    "dec": 45.131,
+    "mag": 2.87,
+    "spectral": "A0IV"
+  },
+  {
+    "designation": "ε Cyg",
+    "name": null,
+    "constellation": "Лебедя",
+    "ra": 305.256,
+    "dec": 33.97,
+    "mag": 2.46,
+    "spectral": "K0III"
+  },
+  {
+    "designation": "δ Cru",
+    "name": null,
+    "constellation": "Южного Креста",
+    "ra": 183.786,
+    "dec": -58.749,
+    "mag": 2.8,
+    "spectral": "B2IV"
+  },
+  {
+    "designation": "β Sco",
+    "name": null,
+    "constellation": "Скорпиона",
+    "ra": 241.359,
+    "dec": -19.805,
+    "mag": 2.56,
+    "spectral": "B1V"
+  },
+  {
+    "designation": "δ Sco",
+    "name": null,
+    "constellation": "Скорпиона",
+    "ra": 240.083,
+    "dec": -22.622,
+    "mag": 2.29,
+    "spectral": "B0.3IV"
+  },
+  {
+    "designation": "σ Sco",
+    "name": null,
+    "constellation": "Скорпиона",
+    "ra": 247.555,
+    "dec": -25.593,
+    "mag": 2.89,
+    "spectral": "B1III"
+  },
+  {
+    "designation": "τ Sco",
+    "name": null,
+    "constellation": "Скорпиона",
+    "ra": 248.97,
+    "dec": -28.216,
+    "mag": 2.82,
+    "spectral": "B0V"
+  },
+  {
+    "designation": "ε Sco",
+    "name": null,
+    "constellation": "Скорпиона",
+    "ra": 252.541,
+    "dec": -34.293,
+    "mag": 2.29,
+    "spectral": "K1III"
+  },
+  {
+    "designation": "δ Leo",
+    "name": "Зосма",
+    "constellation": "Льва",
+    "ra": 168.527,
+    "dec": 20.524,
+    "mag": 2.56,
+    "spectral": "A4V"
+  },
+  {
+    "designation": "θ Leo",
+    "name": "Чорт",
+    "constellation": "Льва",
+    "ra": 168.869,
+    "dec": 15.43,
+    "mag": 3.34,
+    "spectral": "A2V"
+  },
+  {
+    "designation": "ε Leo",
+    "name": null,
+    "constellation": "Льва",
+    "ra": 148.239,
+    "dec": 23.774,
+    "mag": 2.98,
+    "spectral": "G1II"
+  },
+  {
+    "designation": "ζ Tau",
+    "name": null,
+    "constellation": "Тельца",
+    "ra": 84.411,
+    "dec": 21.143,
+    "mag": 3.0,
+    "spectral": "B2IV"
+  },
+  {
+    "designation": "γ Leo",
+    "name": "Альджеба",
+    "constellation": "Льва",
+    "ra": 154.993,
+    "dec": 19.842,
+    "mag": 2.01,
+    "spectral": "K1III"
+  },
+  {
+    "designation": "θ Sco",
+    "name": "Сарган",
+    "constellation": "Скорпиона",
+    "ra": 264.33,
+    "dec": -42.998,
+    "mag": 1.86,
+    "spectral": "F1II"
+  }
+]
